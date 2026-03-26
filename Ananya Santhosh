@@ -1,0 +1,36 @@
+# Tech Team Chellenge Submission 
+
+## Submitted by 
+   Ananya Santhosh L S
+
+## Project Overview
+This repository contains my solution for the Foss Club Tech Team challenge.The website template was enhanced by adding new sections, improving layout, and optimizing the project documentation.
+
+## Features Implemented
+-Contact section added.
+-Minimum 4 event cards added.
+-Images added to all event cards.
+-Card aligned using Flexbox.
+-Register button redirect to a new page.
+
+## Workflow to Clone and Contribute
+
+### Fork the Repository
+Fork the original repository from GitHub.
+
+### Clone the Repository
+```bash
+git clone https://github.com/YOUR-USERNAME/tech_interview_2026.git
+cd tech_interview_2026
+```
+### Commit and Push
+```bash
+git add .
+git commit -m "Completed tech team challenge updates"
+git push
+```
+### Create Pull Request
+Open your forked repository and click **Compare & Pull Request**.
+
+## Deployment
+The website is deployed using GitHub Pages.
